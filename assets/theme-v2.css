@@ -1,0 +1,137 @@
+/* World Events landing pages, v2: white and yellow theme.
+   Loads after styles.css and only changes the look; layout and copy are shared with v1. */
+
+:root {
+  color-scheme: light;
+
+  --bg: #FFFFFF;
+  --bg-alt: #FFF9E8;
+  --card: #FFFFFF;
+  --cta-bg: #FFC20E;
+
+  --text: #45454D;
+  --text-soft: #27272A;
+  --text-strong: #18181B;
+  --heading: #111111;
+  --muted: #6B6B73;
+  --faint: #9A9AA3;
+
+  --accent: #8A5A00;
+  --link: #8A5A00;
+  --link-hover: #111111;
+  --btn: #FFC20E;
+  --btn-hover: #FFB300;
+
+  --icon: #111111;
+  --icon-bg: #FFC20E;
+  --purple-line: #FFC20E;
+  --line: #ECE7DA;
+  --line-soft: #F2ECDC;
+  --card-line: #EEE9DC;
+}
+
+/* Header */
+.site-header { background: #FFFFFF; border-bottom-color: #EFEAE0; }
+.header-phone { color: #18181B; }
+.header-phone:hover { color: #8A5A00; }
+
+/* Buttons */
+.btn-primary, .btn-primary:hover { color: #111111; }
+.btn-primary { box-shadow: 0 8px 20px rgba(255, 179, 0, 0.32); }
+.btn-outline, .btn-outline:hover { color: #111111; }
+.btn-outline { border-color: #111111; }
+.btn-outline:hover { background: #111111; border-color: #111111; color: #FFFFFF; }
+
+/* Hero */
+.hero-lead { color: #45454D; }
+mark.hl {
+  padding: 0 4px; color: inherit;
+  background: linear-gradient(transparent 58%, #FFC20E 58%, #FFC20E 90%, transparent 90%);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.hero-media { isolation: isolate; }
+.hero-media::before {
+  content: ''; position: absolute; inset: 20px -20px -20px 20px; z-index: -1;
+  border-radius: 22px; background: #FFC20E;
+}
+.hero-media img { box-shadow: 0 20px 44px rgba(17, 17, 17, 0.14); }
+.hero-media figcaption { background: rgba(17, 17, 17, 0.86); color: #FFFFFF; }
+.reply-badge {
+  background: #FFF6D6; border-color: #FFD95A; box-shadow: none; color: #3D2E00;
+}
+.reply-badge strong { color: #111111; }
+.reply-badge .icon { color: #E6A100; }
+.checks li { color: #27272A; }
+.checks .icon {
+  width: 20px; height: 20px; margin-top: 2px; padding: 3px;
+  border-radius: 50%; background: #FFC20E; color: #111111;
+}
+
+/* Trust strip */
+.trust-strip { background: #111111; border-top-color: #111111; }
+.trust-inner p { color: #FFFFFF; }
+.trust-inner .icon { color: #FFC20E; }
+
+/* Sections and cards */
+.section-alt { background: #FFF9E8; border-top-color: #F4EBD0; border-bottom-color: #F4EBD0; }
+.card, .feature { box-shadow: 0 1px 2px rgba(17, 17, 17, 0.04), 0 10px 28px rgba(17, 17, 17, 0.06); }
+.work-item img, .split-media { box-shadow: 0 14px 34px rgba(17, 17, 17, 0.12); }
+.step { border-top-color: #E9E2CF; }
+.step:first-child { border-top-color: #FFC20E; }
+.step-num {
+  align-self: flex-start; padding: 2px 10px; border-radius: 999px;
+  background: #FFC20E; color: #111111;
+}
+.text-link:hover, .form-link:hover { color: #111111; }
+
+/* Quote: a dark band so the form stands out */
+#quote { background: #111111; border-top-color: #111111; border-bottom-color: #111111; }
+#quote .eyebrow { color: #FFC20E; }
+#quote h2 { color: #FFFFFF; }
+#quote .lead { color: #C9C9CF; }
+#quote .quote-form { background: #FFFFFF; border-color: #FFFFFF; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }
+#quote .field { color: #27272A; }
+#quote .req { color: #D97706; }
+#quote .input { background-color: #F8F6F0; border-color: #E2DCCB; color: #111111; }
+#quote .input::placeholder { color: #9A9AA3; }
+#quote .input:focus { outline-color: #111111; }
+#quote select.input {
+  background-repeat: no-repeat; background-position: right 16px center;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2345454D' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+#quote .form-note { color: #6B6B73; }
+#quote .form-note a { color: #8A5A00; }
+#quote .contact-card { background: #1C1C1F; border-color: #2A2A2E; }
+#quote .contact-title { color: #FFFFFF; }
+#quote .contact-card a, #quote .contact-address { color: #E4E4E7; }
+#quote .contact-card a:hover { color: #FFC20E; }
+#quote .contact-card .icon { color: #FFC20E; }
+
+/* FAQ */
+.faq-list details { border-bottom-color: #ECE7DA; }
+.faq-list summary { color: #111111; }
+.faq-list summary .icon { color: #B07800; }
+
+/* Closing call to action: yellow band, dark buttons */
+.cta-band { background: #FFC20E; border-color: #FFC20E; }
+.cta-copy p { color: #3D2E00; }
+.cta-band .btn-primary { background: #111111; color: #FFFFFF; box-shadow: none; }
+.cta-band .btn-primary:hover { background: #000000; color: #FFFFFF; }
+.cta-band .btn-outline { border-color: #111111; color: #111111; }
+.cta-band .btn-outline:hover { background: #111111; color: #FFC20E; }
+
+/* Footer stays dark */
+.site-footer { background: #111111; border-top-color: #111111; }
+.footer-brand, .footer-col { color: #A1A1AA; }
+.footer-title { color: #FFFFFF; }
+.footer-col a { color: #D4D4D8; }
+.footer-col a:hover { color: #FFC20E; }
+.footer-copy { color: #71717A; }
+
+/* Phone bottom bar */
+.sticky-cta { background: rgba(255, 255, 255, 0.97); border-color: #ECE7DA; box-shadow: 0 -6px 24px rgba(17, 17, 17, 0.12); }
+.sticky-cta .btn-primary { box-shadow: none; }
+
+@media (max-width: 760px) {
+  .hero-media::before { inset: 12px -10px -12px 10px; }
+}
