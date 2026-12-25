@@ -20,8 +20,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="assets/styles.css">
-<script src="assets/script.js" defer></script>
+<link rel="stylesheet" href="assets/styles.css?v=8fc641ab">
+<script src="assets/script.js?v=5ec23d80" defer></script>
 </head>
 <body data-page="exhibition-stand-contractor" data-variant="v1">
 <!-- Google Tag Manager (noscript): paste the <body> part of your GTM snippet here -->
@@ -66,20 +66,19 @@
         <p class="reply-badge"><svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg><span>Average WhatsApp reply time: <strong>60 seconds</strong></span></p>
         <div class="btn-row">
           <a class="btn btn-primary btn-lg" href="https://wa.me/971558453100?text=Hi%20World%20Events%2C%20I&#x27;m%20looking%20for%20an%20exhibition%20stand%20contractor.%20Show%20name%2C%20stand%20size%20and%20dates%3A%20" target="_blank" rel="noopener" data-track="whatsapp" data-location="hero"><svg class="icon icon-20" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Get a quote on WhatsApp</a>
-          <a class="btn btn-outline btn-lg" href="tel:+971558453100" data-track="call" data-location="hero"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Call +971 55 845 3100</a>
         </div>
       </div>
-      <ul class="checks checks-grid">
-        <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Materials sourced and built in-house</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Electrical and lighting to venue safety standards</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Installed and dismantled by our crew</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Storage available for reuse</li>
-      </ul>
     </div>
     <figure class="hero-media">
-      <img src="assets/images/stand-hero.webp" srcset="assets/images/stand-hero-800.webp 800w, assets/images/stand-hero.webp 1600w" sizes="(min-width: 1100px) 540px, 100vw" width="1600" height="1200" fetchpriority="high" alt="Exhibition stand with navy and white branding, a reception counter and a lounge area">
+      <img src="assets/images/stand-hero.webp" srcset="assets/images/stand-hero-800.webp 800w, assets/images/stand-hero.webp 1600w" sizes="(min-width: 1096px) 540px, 100vw" width="1600" height="1200" fetchpriority="high" alt="Exhibition stand with navy and white branding, a reception counter and a lounge area">
       <figcaption>Designed, built and installed by World Events</figcaption>
     </figure>
+    <ul class="checks checks-grid hero-checks">
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Materials sourced and built in-house</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Electrical and lighting to venue safety standards</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Installed and dismantled by our crew</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Storage available for reuse</li>
+    </ul>
   </section>
 
   <div class="trust-strip">
@@ -320,13 +319,7 @@
   <p class="footer-copy">© <span id="year">2026</span> World Events Management. All rights reserved.</p>
 </footer>
 
-<!-- Phone-only contact bar -->
-<div class="sticky-cta" role="region" aria-label="Quick contact">
-  <a class="btn btn-primary sticky-wa" href="https://wa.me/971558453100?text=Hi%20World%20Events%2C%20I&#x27;m%20looking%20for%20an%20exhibition%20stand%20contractor.%20Show%20name%2C%20stand%20size%20and%20dates%3A%20" target="_blank" rel="noopener" data-track="whatsapp" data-location="sticky-bar"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>WhatsApp quote</a>
-  <a class="btn btn-outline sticky-call" href="tel:+971558453100" aria-label="Call World Events" data-track="call" data-location="sticky-bar"><svg class="icon icon-20" aria-hidden="true"><use href="#i-phone"></use></svg></a>
-</div>
-
-<!-- WhatsApp chat widget (tablet and desktop; phones use the bottom bar) -->
+<!-- Floating contact buttons, always on screen: Call, and the WhatsApp chat below it -->
 <div class="wa-widget">
   <div class="wa-panel" id="wa-panel" role="dialog" aria-label="Chat with World Events on WhatsApp" hidden>
     <div class="wa-head">
@@ -344,8 +337,11 @@
     </div>
     <a class="wa-start" href="https://wa.me/971558453100?text=Hi%20World%20Events%2C%20I&#x27;m%20looking%20for%20an%20exhibition%20stand%20contractor.%20Show%20name%2C%20stand%20size%20and%20dates%3A%20" target="_blank" rel="noopener" data-track="whatsapp" data-location="chat-widget"><svg class="icon icon-20" aria-hidden="true"><use href="#i-whatsapp"></use></svg>Start chat on WhatsApp</a>
   </div>
-  <p class="wa-teaser" hidden><span>Need a quote? Chat with us on WhatsApp.</span><button class="wa-teaser-close" type="button" aria-label="Dismiss"><svg class="icon wa-x" aria-hidden="true"><use href="#i-plus"></use></svg></button></p>
-  <button class="wa-fab" type="button" aria-label="Chat with us on WhatsApp" aria-expanded="false" aria-controls="wa-panel"><svg class="icon wa-fab-icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg></button>
+  <a class="call-fab" href="tel:+971558453100" aria-label="Call World Events on +971 55 845 3100" data-track="call" data-location="floating-button"><svg class="icon call-fab-icon" aria-hidden="true"><use href="#i-phone"></use></svg><span class="call-fab-label" aria-hidden="true">Call +971 55 845 3100</span></a>
+  <div class="wa-fab-row">
+    <p class="wa-teaser" hidden><span>Need a quote? Chat with us on WhatsApp.</span><button class="wa-teaser-close" type="button" aria-label="Dismiss"><svg class="icon wa-x" aria-hidden="true"><use href="#i-plus"></use></svg></button></p>
+    <button class="wa-fab" type="button" aria-label="Chat with us on WhatsApp" aria-expanded="false" aria-controls="wa-panel"><svg class="icon wa-fab-icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg></button>
+  </div>
 </div>
 
 </body>

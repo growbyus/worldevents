@@ -72,6 +72,14 @@ mark.hl {
 .trust-inner p { color: #FFFFFF; }
 .trust-inner .icon { color: #FFC20E; }
 
+/* Floating buttons */
+.call-fab { background: #FFC20E; color: #111111; box-shadow: 0 10px 26px rgba(17, 17, 17, 0.24); }
+@media (hover: hover) {
+  .call-fab:hover { background: #FFB300; color: #111111; }
+}
+.call-fab-label { background: #111111; color: #FFFFFF; }
+.wa-fab { box-shadow: 0 10px 26px rgba(17, 17, 17, 0.24); }
+
 /* Sections and cards */
 .section-alt { background: #FFF9E8; border-top-color: #F4EBD0; border-bottom-color: #F4EBD0; }
 .card, .feature { box-shadow: 0 1px 2px rgba(17, 17, 17, 0.04), 0 10px 28px rgba(17, 17, 17, 0.06); }
@@ -128,10 +136,12 @@ mark.hl {
 .footer-col a:hover { color: #FFC20E; }
 .footer-copy { color: #71717A; }
 
-/* Phone bottom bar */
-.sticky-cta { background: rgba(255, 255, 255, 0.97); border-color: #ECE7DA; box-shadow: 0 -6px 24px rgba(17, 17, 17, 0.12); }
-.sticky-cta .btn-primary { box-shadow: none; }
+/* Stacked hero: room for the yellow block between the photo and the key points */
+@media (max-width: 1095px) {
+  .hero-checks { margin-top: 20px; }
+}
 
 @media (max-width: 760px) {
   .hero-media::before { inset: 12px -10px -12px 10px; }
+  .hero-checks { margin-top: 12px; }
 }

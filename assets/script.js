@@ -77,7 +77,7 @@
     });
   }
 
-  /* WhatsApp chat widget (tablet and desktop; phones use the bottom bar) */
+  /* Floating buttons, always on screen: Call (a plain tel: link) and the WhatsApp chat box */
   var widget = document.querySelector('.wa-widget');
   var widgetShown = function () {};
 
@@ -130,7 +130,7 @@
       if (!teaser || teaserTimer || remember('we_teaser_seen')) return;
       teaserTimer = window.setTimeout(function () {
         var desktop = window.matchMedia && window.matchMedia('(min-width: 761px)').matches;
-        if (desktop && body.classList.contains('show-sticky') && panel.hidden) {
+        if (desktop && body.classList.contains('past-hero') && panel.hidden) {
           teaser.hidden = false;
           remember('we_teaser_seen', '1');
           window.setTimeout(function () { teaser.hidden = true; }, 9000);
@@ -141,9 +141,8 @@
     };
   }
 
-  /* The floating contact options (bottom bar on phones, chat widget on larger screens) appear
-     only once the hero's own buttons have scrolled away, and step aside while the quote form
-     or the closing call to action is on screen, so two WhatsApp buttons are never in view at once. */
+  /* The "Need a quote?" nudge waits until the hero's button has scrolled away, and never shows
+     while the quote form or the closing call to action is on screen. */
   if ('IntersectionObserver' in window) {
     var watched = [document.querySelector('.hero .btn-row'), document.getElementById('quote'), document.querySelector('.cta-band')]
       .filter(function (el) { return !!el; });
@@ -155,13 +154,13 @@
         if (!entry.isIntersecting && i > -1) inView.splice(i, 1);
       });
       var show = inView.length === 0;
-      body.classList.toggle('show-sticky', show);
+      body.classList.toggle('past-hero', show);
       if (show) widgetShown();
     });
     watched.forEach(function (el) { observer.observe(el); });
   }
 
-  /* Phones: hide the bottom contact bar while someone is typing, so it never covers a field */
+  /* Phones: hide the floating buttons while someone is typing, so they never cover a field */
   var isField = function (el) {
     return el && /^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName);
   };
